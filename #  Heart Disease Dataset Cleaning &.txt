@@ -1,0 +1,68 @@
+#  Heart Disease Dataset Cleaning & Preprocessing
+
+##  Project Overview
+This project focuses on cleaning and preprocessing the Heart Disease dataset to prepare it for machine learning modeling.  
+The goal is to improve data quality, handle inconsistencies, and create a model-ready dataset.
+
+---
+
+##  Dataset
+Dataset used: Heart Disease Dataset  
+
+File used in this project:
+/content/heart_disease_data
+
+
+##The dataset includes medical attributes such as:
+- Age
+- Sex
+- Chest Pain Type
+- Resting Blood Pressure
+- Cholesterol
+- Fasting Blood Sugar
+- Maximum Heart Rate
+- Target (Heart Disease presence)
+
+---
+
+##  Data Cleaning Process
+
+The following preprocessing steps were performed:
+
+- Exploratory Data Analysis (EDA)
+- Handling missing values
+- Checking duplicate records
+- Outlier detection and treatment
+- Data type correction
+- Feature encoding (categorical variables)
+- Feature scaling (if required)
+
+
+---
+
+##  Objective
+
+To transform raw medical data into a clean, structured, and machine-learning-ready dataset suitable for predictive modeling.
+
+---
+
+##  Tools & Libraries
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+---
+
+
+---
+
+##  Author
+
+Amal Elsayeh  
+AI & Machine Learning Enthusiast
+
+
